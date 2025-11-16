@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prova de Divisão com Decimais + Gabarito</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.4;
+            background-color: #f5f5f5;
+            color: #333;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-top: 20px;
+        }
+        
+        .prova, .gabarito {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 15px;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 8px;
+            font-size: 24px;
+        }
+        
+        h2 {
+            color: #3498db;
+            font-size: 18px;
+            font-weight: normal;
+        }
+        
+        .student-info {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+            padding: 12px 15px;
+            background-color: #f0f7ff;
+            border-radius: 5px;
+            border: 1px solid #d0e3ff;
+        }
+        
+        .questions {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 15px;
+        }
+        
+        .question {
+            margin-bottom: 15px;
+            padding: 15px;
+            background-color: #f5f9ff;
+            border-radius: 5px;
+            border: 1px solid #e1ecff;
+        }
+        
+        .question-number {
+            font-weight: bold;
+            margin-bottom: 8px;
+            color: #2c3e50;
+            font-size: 16px;
+        }
+        
+        .division {
+            font-size: 16px;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .answer-space {
+            border-bottom: 1px solid #333;
+            display: inline-block;
+            width: 100px;
+            margin-left: 10px;
+            height: 20px;
+        }
+        
+        .work-space {
+            height: 50px;
+            border: 1px dashed #ccc;
+            border-radius: 3px;
+            margin-top: 8px;
+            background-color: #fefefe;
+        }
+        
+        .answer-item {
+            margin-bottom: 20px;
+            padding: 15px;
+            background-color: #f8fff8;
+            border-radius: 5px;
+            border: 1px solid #e1ffe1;
+        }
+        
+        .result {
+            font-weight: bold;
+            color: #27ae60;
+            font-size: 16px;
+        }
+        
+        .calculation {
+            margin-top: 10px;
+            font-size: 14px;
+            color: #7f8c8d;
+            line-height: 1.5;
+        }
+        
+        .step {
+            margin-bottom: 5px;
+            padding-left: 15px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 25px;
+            padding-top: 15px;
+            border-top: 1px solid #ddd;
+            color: #7f8c8d;
+        }
+        
+        @media print {
+            body {
+                background-color: white;
+                padding: 0;
+            }
+            
+            .container {
+                display: block;
+            }
+            
+            .gabarito {
+                page-break-before: always;
+                margin-top: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- PROVA -->
+    <div class="prova">
+        <div class="header">
+            <h1>Prova de Matemática</h1>
+            <h2>Divisão com Números Decimais - 2 Casas Decimais</h2>
+        </div>
+        
+        <div class="student-info">
+            <div>
+                <strong>Nome:</strong> ___________________________
+            </div>
+            <div>
+                <strong>Data:</strong> ___________________
+            </div>
+        </div>
+        
+        <div class="questions">
+            <div class="question">
+                <div class="question-number">1. Calcule: 12,45 ÷ 2,15</div>
+                <div class="division">
+                    12,45 ÷ 2,15 = <span class="answer-space"></span>
+                </div>
+                <div class="work-space"></div>
+            </div>
+            
+            <div class="question">
+                <div class="question-number">2. Calcule: 18,72 ÷ 3,12</div>
+                <div class="division">
+                    18,72 ÷ 3,12 = <span class="answer-space"></span>
+                </div>
+                <div class="work-space"></div>
+            </div>
+            
+            <div class="question">
+                <div class="question-number">3. Calcule: 25,60 ÷ 4,00</div>
+                <div class="division">
+                    25,60 ÷ 4,00 = <span class="answer-space"></span>
+                </div>
+                <div class="work-space"></div>
+            </div>
+            
+            <div class="question">
+                <div class="question-number">4. Calcule: 33,25 ÷ 5,75</div>
+                <div class="division">
+                    33,25 ÷ 5,75 = <span class="answer-space"></span>
+                </div>
+                <div class="work-space"></div>
+            </div>
+            
+            <div class="question">
+                <div class="question-number">5. Calcule: 42,84 ÷ 6,12</div>
+                <div class="division">
+                    42,84 ÷ 6,12 = <span class="answer-space"></span>
+                </div>
+                <div class="work-space"></div>
+            </div>
+            
+            <div class="question">
+                <div class="question-number">6. Calcule: 56,70 ÷ 7,35</div>
+                <div class="division">
+                    56,70 ÷ 7,35 = <span class="answer-space"></span>
+                </div>
+                <div class="work-space"></div>
+            </div>
+            
+            <div class="question">
+                <div class="question-number">7. Calcule: 64,80 ÷ 8,10</div>
+                <div class="division">
+                    64,80 ÷ 8,10 = <span class="answer-space"></span>
+                </div>
+                <div class="work-space"></div>
+            </div>
+            
+            <div class="question">
+                <div class="question-number">8. Calcule: 72,90 ÷ 9,10</div>
+                <div class="division">
+                    72,90 ÷ 9,10 = <span class="answer-space"></span>
+                </div>
+                <div class="work-space"></div>
+            </div>
+            
+            <div class="question">
+                <div class="question-number">9. Calcule: 81,00 ÷ 10,12</div>
+                <div class="division">
+                    81,00 ÷ 10,12 = <span class="answer-space"></span>
+                </div>
+                <div class="work-space"></div>
+            </div>
+            
+            <div class="question">
+                <div class="question-number">10. Calcule: 95,20 ÷ 11,90</div>
+                <div class="division">
+                    95,20 ÷ 11,90 = <span class="answer-space"></span>
+                </div>
+                <div class="work-space"></div>
+            </div>
+            
+            <div class="question">
+                <div class="question-number">11. Calcule: 108,36 ÷ 12,04</div>
+                <div class="division">
+                    108,36 ÷ 12,04 = <span class="answer-space"></span>
+                </div>
+                <div class="work-space"></div>
+            </div>
+            
+            <div class="question">
+                <div class="question-number">12. Calcule: 121,44 ÷ 13,20</div>
+                <div class="division">
+                    121,44 ÷ 13,20 = <span class="answer-space"></span>
+                </div>
+                <div class="work-space"></div>
+            </div>
+            
+            <div class="question">
+                <div class="question-number">13. Calcule: 135,52 ÷ 14,32</div>
+                <div class="division">
+                    135,52 ÷ 14,32 = <span class="answer-space"></span>
+                </div>
+                <div class="work-space"></div>
+            </div>
+            
+            <div class="question">
+                <div class="question-number">14. Calcule: 150,50 ÷ 15,05</div>
+                <div class="division">
+                    150,50 ÷ 15,05 = <span class="answer-space"></span>
+                </div>
+                <div class="work-space"></div>
+            </div>
+            
+            <div class="question">
+                <div class="question-number">15. Calcule: 165,60 ÷ 16,56</div>
+                <div class="division">
+                    165,60 ÷ 16,56 = <span class="answer-space"></span>
+                </div>
+                <div class="work-space"></div>
+            </div>
+            
+            <div class="question">
+                <div class="question-number">16. Calcule: 182,70 ÷ 17,40</div>
+                <div class="division">
+                    182,70 ÷ 17,40 = <span class="answer-space"></span>
+                </div>
+                <div class="work-space"></div>
+            </div>
+            
+            <div class="question">
+                <div class="question-number">17. Calcule: 198,80 ÷ 18,52</div>
+                <div class="division">
+                    198,80 ÷ 18,52 = <span class="answer-space"></span>
+                </div>
+                <div class="work-space"></div>
+            </div>
+            
+            <div class="question">
+                <div class="question-number">18. Calcule: 216,90 ÷ 19,68</div>
+                <div class="division">
+                    216,90 ÷ 19,68 = <span class="answer-space"></span>
+                </div>
+                <div class="work-space"></div>
+            </div>
+            
+            <div class="question">
+                <div class="question-number">19. Calcule: 234,00 ÷ 20,80</div>
+                <div class="division">
+                    234,00 ÷ 20,80 = <span class="answer-space"></span>
+                </div>
+                <div class="work-space"></div>
+            </div>
+            
+            <div class="question">
+                <div class="question-number">20. Calcule: 252,20 ÷ 21,92</div>
+                <div class="division">
+                    252,20 ÷ 21,92 = <span class="answer-space"></span>
+                </div>
+                <div class="work-space"></div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p><strong>Boa prova!</strong></p>
+        </div>
+    </div>
+
+    <!-- GABARITO -->
+    <div class="gabarito">
+        <div class="header">
+            <h1>Gabarito - Divisão com Números Decimais</h1>
+            <h2>Resolução Passo a Passo</h2>
+        </div>
+        
+        <div class="questions">
+            <div class="answer-item">
+                <div class="question-number">1. 12,45 ÷ 2,15 = <span class="result">5,79</span></div>
+                <div class="calculation">
+                    <div class="step">1º passo: Multiplicar dividendo e divisor por 100 para eliminar vírgulas</div>
+                    <div class="step">12,45 × 100 = 1.245 | 2,15 × 100 = 215</div>
+                    <div class="step">2º passo: Dividir 1.245 ÷ 215 = 5,79</div>
+                    <div class="step">3º passo: Verificação: 5,79 × 2,15 = 12,4485 ≈ 12,45</div>
+                </div>
+            </div>
+            
+            <div class="answer-item">
+                <div class="question-number">2. 18,72 ÷ 3,12 = <span class="result">6,00</span></div>
+                <div class="calculation">
+                    <div class="step">1º passo: Multiplicar por 100: 1.872 ÷ 312</div>
+                    <div class="step">2º passo: 312 × 6 = 1.872</div>
+                    <div class="step">3º passo: Resultado exato: 6,00</div>
+                </div>
+            </div>
+            
+            <div class="answer-item">
+                <div class="question-number">3. 25,60 ÷ 4,00 = <span class="result">6,40</span></div>
+                <div class="calculation">
+                    <div class="step">1º passo: Eliminar vírgulas: 2.560 ÷ 400</div>
+                    <div class="step">2º passo: 400 × 6,4 = 2.560</div>
+                    <div class="step">3º passo: Resultado: 6,40</div>
+                </div>
+            </div>
+            
+            <div class="answer-item">
+                <div class="question-number">4. 33,25 ÷ 5,75 = <span class="result">5,78</span></div>
+                <div class="calculation">
+                    <div class="step">1º passo: Multiplicar por 100: 3.325 ÷ 575</div>
+                    <div class="step">2º passo: 575 × 5,78 = 3.323,5 ≈ 3.325</div>
+                    <div class="step">3º passo: Arredondamento para 2 casas decimais</div>
+                </div>
+            </div>
+            
+            <div class="answer-item">
+                <div class="question-number">5. 42,84 ÷ 6,12 = <span class="result">7,00</span></div>
+                <div class="calculation">
+                    <div class="step">1º passo: 4.284 ÷ 612</div>
+                    <div class="step">2º passo: 612 × 7 = 4.284</div>
+                    <div class="step">3º passo: Divisão exata: 7,00</div>
+                </div>
+            </div>
+            
+            <div class="answer-item">
+                <div class="question-number">6. 56,70 ÷ 7,35 = <span class="result">7,71</span></div>
+                <div class="calculation">
+                    <div class="step">1º passo: 5.670 ÷ 735</div>
+                    <div class="step">2º passo: 735 × 7,714 ≈ 5.670 (arredondado para 7,71)</div>
+                    <div class="step">3º passo: Resultado com 2 casas decimais</div>
+                </div>
+            </div>
+            
+            <div class="answer-item">
+                <div class="question-number">7. 64,80 ÷ 8,10 = <span class="result">8,00</span></div>
+                <div class="calculation">
+                    <div class="step">1º passo: 6.480 ÷ 810</div>
+                    <div class="step">2º passo: 810 × 8 = 6.480</div>
+                    <div class="step">3º passo: Divisão exata: 8,00</div>
+                </div>
+            </div>
+            
+            <div class="answer-item">
+                <div class="question-number">8. 72,90 ÷ 9,10 = <span class="result">8,01</span></div>
+                <div class="calculation">
+                    <div class="step">1º passo: 7.290 ÷ 910</div>
+                    <div class="step">2º passo: 910 × 8,01 = 7.289,1 ≈ 7.290</div>
+                    <div class="step">3º passo: Resultado aproximado</div>
+                </div>
+            </div>
+            
+            <div class="answer-item">
+                <div class="question-number">9. 81,00 ÷ 10,12 = <span class="result">8,00</span></div>
+                <div class="calculation">
+                    <div class="step">1º passo: 8.100 ÷ 1.012</div>
+                    <div class="step">2º passo: 1.012 × 8 = 8.096 ≈ 8.100</div>
+                    <div class="step">3º passo: Aproximação para número inteiro</div>
+                </div>
+            </div>
+            
+            <div class="answer-item">
+                <div class="question-number">10. 95,20 ÷ 11,90 = <span class="result">8,00</span></div>
+                <div class="calculation">
+                    <div class="step">1º passo: 9.520 ÷ 1.190</div>
+                    <div class="step">2º passo: 1.190 × 8 = 9.520</div>
+                    <div class="step">3º passo: Divisão exata: 8,00</div>
+                </div>
+            </div>
+            
+            <div class="answer-item">
+                <div class="question-number">11. 108,36 ÷ 12,04 = <span class="result">9,00</span></div>
+                <div class="calculation">
+                    <div class="step">1º passo: 10.836 ÷ 1.204</div>
+                    <div class="step">2º passo: 1.204 × 9 = 10.836</div>
+                    <div class="step">3º passo: Resultado exato: 9,00</div>
+                </div>
+            </div>
+            
+            <div class="answer-item">
+                <div class="question-number">12. 121,44 ÷ 13,20 = <span class="result">9,20</span></div>
+                <div class="calculation">
+                    <div class="step">1º passo: 12.144 ÷ 1.320</div>
+                    <div class="step">2º passo: 1.320 × 9,2 = 12.144</div>
+                    <div class="step">3º passo: Divisão exata: 9,20</div>
+                </div>
+            </div>
+            
+            <div class="answer-item">
+                <div class="question-number">13. 135,52 ÷ 14,32 = <span class="result">9,46</span></div>
+                <div class="calculation">
+                    <div class="step">1º passo: 13.552 ÷ 1.432</div>
+                    <div class="step">2º passo: 1.432 × 9,46 = 13.546,72 ≈ 13.552</div>
+                    <div class="step">3º passo: Resultado aproximado</div>
+                </div>
+            </div>
+            
+            <div class="answer-item">
+                <div class="question-number">14. 150,50 ÷ 15,05 = <span class="result">10,00</span></div>
+                <div class="calculation">
+                    <div class="step">1º passo: 15.050 ÷ 1.505</div>
+                    <div class="step">2º passo: 1.505 × 10 = 15.050</div>
+                    <div class="step">3º passo: Divisão exata: 10,00</div>
+                </div>
+            </div>
+            
+            <div class="answer-item">
+                <div class="question-number">15. 165,60 ÷ 16,56 = <span class="result">10,00</span></div>
+                <div class="calculation">
+                    <div class="step">1º passo: 16.560 ÷ 1.656</div>
+                    <div class="step">2º passo: 1.656 × 10 = 16.560</div>
+                    <div class="step">3º passo: Resultado exato: 10,00</div>
+                </div>
+            </div>
+            
+            <div class="answer-item">
+                <div class="question-number">16. 182,70 ÷ 17,40 = <span class="result">10,50</span></div>
+                <div class="calculation">
+                    <div class="step">1º passo: 18.270 ÷ 1.740</div>
+                    <div class="step">2º passo: 1.740 × 10,5 = 18.270</div>
+                    <div class="step">3º passo: Divisão exata: 10,50</div>
+                </div>
+            </div>
+            
+            <div class="answer-item">
+                <div class="question-number">17. 198,80 ÷ 18,52 = <span class="result">10,73</span></div>
+                <div class="calculation">
+                    <div class="step">1º passo: 19.880 ÷ 1.852</div>
+                    <div class="step">2º passo: 1.852 × 10,73 = 19.879,96 ≈ 19.880</div>
+                    <div class="step">3º passo: Aproximação para 2 casas decimais</div>
+                </div>
+            </div>
+            
+            <div class="answer-item">
+                <div class="question-number">18. 216,90 ÷ 19,68 = <span class="result">11,02</span></div>
+                <div class="calculation">
+                    <div class="step">1º passo: 21.690 ÷ 1.968</div>
+                    <div class="step">2º passo: 1.968 × 11,02 = 21.687,36 ≈ 21.690</div>
+                    <div class="step">3º passo: Resultado aproximado</div>
+                </div>
+            </div>
+            
+            <div class="answer-item">
+                <div class="question-number">19. 234,00 ÷ 20,80 = <span class="result">11,25</span></div>
+                <div class="calculation">
+                    <div class="step">1º passo: 23.400 ÷ 2.080</div>
+                    <div class="step">2º passo: 2.080 × 11,25 = 23.400</div>
+                    <div class="step">3º passo: Divisão exata: 11,25</div>
+                </div>
+            </div>
+            
+            <div class="answer-item">
+                <div class="question-number">20. 252,20 ÷ 21,92 = <span class="result">11,51</span></div>
+                <div class="calculation">
+                    <div class="step">1º passo: 25.220 ÷ 2.192</div>
+                    <div class="step">2º passo: 2.192 × 11,51 = 25.219,92 ≈ 25.220</div>
+                    <div class="step">3º passo: Aproximação para 2 casas decimais</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p><strong>Observação:</strong> Alguns resultados são aproximações devido ao arredondamento para 2 casas decimais.</p>
+        </div>
+    </div>
+</body>
+</html>
